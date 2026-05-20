@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+	<!--section heading-->
+<head>
+	<!--section mata chata -->
+	<meta charset="UTF-8">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!--section title-->
+	<title>solor shop</title>
+
+	<!--section shop logo-->
+	<div class="logo">
+            <img src="image/logo.png" alt="solor shop logo" width="70px"height="70px" >
+           </div> 
+
+		   	<!--section link Css fill-->
+  <link rel="stylesheet" href="style.css">
+		   
+		   <!--section link JavaScript fill-->
+  <script src="script.js"></script>
+
+
+  <!--section inlin CSS-->
+
+	 <style>
+	html{
+		background-image: url(image/bag.jpg);
+	background-color:lightblue;}
+
+	/*sectionn heading*/
+	h1{
+	text-align:center;
+	color:blue;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+	background-color:black;
+	padding:35%;
+	margin:40px;
+	
+	}	
+
+	/*section product grid*/
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 60px;
+      justify-content: flex-start;
+      padding: 20px;
+    }
+    /*section product card*/
+    .product-card{
+		height: 370px;
+      width: 170px;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      background: lightgrey;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+	  transition: transform 0.3s ease;
+	}
+	.product-card{
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(10px);
+border: 1px solid rgba(255,255,255,0.2);
+border-radius: 20px;
+padding: 20px;
+color: white;
+box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+	}
+    /*section image */
+    .product-card img {
+      object-fit: cover;
+      width: 100%;
+      height: 200px;
+      border-radius: 8px;
+    }
+    /* section heading 3*/
+    .product-card h3 {
+      margin: 15px 0 10px 0;
+      font-size: 18px;
+    }
+    /*section paragraf */
+    .product-card p {
+      color: #333;
+      font-weight: bold;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+    /*section button */
+    .product-card button {
+
+	 background-color: lightblue;
+    margin-bottom: 15px;
+     
+    }
+    
+   .product-card:hover {
+    transform: translate(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+    /*section media Qury*/
+    @media (max-width: 600px) {
+      .product-card {
+        width: 100%;
+      }
+    }
+	  .logo{
+            text-align: center;
+            padding: 70px;
+        }
+        .logo img { 
+			height: 120px;
+			width: 120px;
+			border-radius: 50%;
+			object-fit: cover;
+			border: 3px solid black;
+			box-shadow: 0 5px 20px rgba(red, green, blue, alpha);
+			transition: transform 0.3s ease;
+        }
+    
+  </style>
+  
+</head>
+<body>
+	<!--navgation box -->
+		<nav class="active" id="nav">
+      <ul>
+
+		<!--section linked index fill-->
+		<li><a href="index.html">home</a></li>
+
+		<!--section linked product fill-->
+		<li><a href="product.html">product</a></li>
+
+		<!--section about this shop -->
+		<li><a href="about.html">about</a></li>
+
+		<!--section contect me order -->
+		<li><a href="contect.html">contect</a></li>
+        </ul>
+		<!-- section product-->
+		 <!--section button -->
+		 <button class="icon" id="toggle">
+        <div class="line line1"></div>
+        <div class="line line2"></div>
+      </button>
+	</nav>
+	<!--section product section-->
+	 <section class="product-grid">
+		<!--section div-->
+    <div class="product-card">
+		<!--section product image-->
+		<img src="image/solor cabil.jfif" alt="product1">
+		<!--section product name -->
+      <h3>solor cabil 4mm</h3>
+	  <!--section product price -->
+      <p>rs70/M</p>
+	  <!--section product button -->
+      <button>Add to Cart</button>
+</div>
+<!--section product card-->
+<div class="product-card">
+	<img src="image/cabil3.jfif" alt="product1">
+	<h3>cabil 3/29</h3>
+	<p>price:50/M</p>
+	<button>add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/cabil7.jfif" alt="product1">
+	<h3>cabil 7/29</h3>
+	<p>price:90/M</p>
+	<button>add to card</button>
+</div>
+<!--section product card-->
+	<div class="product-card">
+		<img src="image/cabil5mm.jpg" alt="product1">
+		<h3>solor cabil 5mm/30M</h3>
+		<p>price:4500</p>
+		<button>add to card </button>
+	</div>
+	<!--section product card-->
+
+	<div class="product-card">
+		<img src="image/cabil12mm.jpg" alt="product1"/>
+		<h3>solor cabil 12mm</h3>
+		<p>price:470/M</p>
+		<button>Add to card</button>
+	</div>
+	<!--section product card-->
+
+<div class="product-card">
+	<img src="image/solor180W.jfif" alt="product1">
+	<h3>solor 180W</h3>
+	<p>price:7500</p>
+	<button>add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/solor220W.png" alt="product1">
+	<h3>solor 220W</h3>
+	<p>price:8000</p>
+	<button>add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/solor280W.jpg" alt="product1">
+	<h3>solor 280W</h3>
+	<p>price:9000</p>
+	<button>add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/solor300.jpg" alt="product1">
+	<h3>solor 300W</h3>
+	<p>price:9500</p>
+	<button>add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/solor350W.jfif" alt="product1">
+	<h3>solor 350W</h3>
+	<p>price:10000</p>
+	<button>Add to card </button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/high quality solor mcb 100A.jfif" alt="product1">
+	<h3>high quality solor mcb 100A</h3>
+	<p>price:1550</p>
+	<button>add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/mcb.jfif" alt="product1">
+	<h3>solor MCB 30A</h3>
+	<p>price:700</p>
+	<button>add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/solor MCB 500A.jfif" alt="product1">
+	<h3>Solor MCB 500A</h3>
+	<p>price:8000</p>
+	<button>add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/solorMCB50A.jfif" alt="product1">
+	<h3>solor MCB 50A</h3>
+	<p>price:1200</p><button>add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/mcb box 1.jfif" alt="product">
+	<h3>MCB,box 1 pd</h3>
+	<p>price:160</p>
+		<button>Add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/mcd box5.jfif" alt="peoduct1">
+	<h3>MCB,box 5pd</h3>
+	<p>price:480</p>
+	<button>Add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/MCB box8.jfif" alt="product1">
+	<h3>MCB,box 8pd</h3>
+	<p>price:800</p>
+	<button>Add to card</button>
+</div>
+<!--section product card-->
+
+<div class="product-card">
+	<img src="image/pvc cable tray.jfif"alt="product1">
+	<h3>pvc cable tray 9F</h3>
+	<p>price:500</p>
+	<button>Add to card </button>
+</div>
+
+	
+	</section>
+	<!--section footer -->
+	<footer style="background:#1e293b; color:white; text-align:center; padding:15px; font-size:18px;">
+  Offer ends in: <span id="timer" style="color:#3b82f6; font-weight:bold;">12:12:10</span>   Offer 10% off
+<!--contect section -->
+<!--section order list-->
+
+<ol style="text-align: left;">
+
+	<!--section contect number-->
+	<li style="background-color: blueviolet;" width="180px">☎️contect:+923700661770 </li>
+
+	<!--section email adres contect-->
+	<li style="background-color: yellowgreen;">📧Email Zaminalia974@gmail.com</li>
+
+	<!--section shop addres -->
+	<li style="background-color: green;">🌠Addres <br>jian Abro Abra location Abra point  </li>
+</ol>
+	<!--section QR cod in whatsapp link -->
+
+	<div style="text-align: center;">
+
+		<!-- section paragraf -->
+
+		<p>contect me </p>
+		<a href="https://whatsapp.com/+923194759110" style="font-size: 2rem; margin: 0 10px; text-decoration: none;"><img src="image/wh.avif" style="border-radius: 50%;width: 35px;height: 35px;"></a>
+<br>
+		<!--section image QR cod-->
+
+	<img src="image/QR.jpg"width="180px"height="190px " ></img>
+
+</div>
+<!--section contect social media -->
+
+<div style="text-align: center; margin: 20px 0;">
+    <h3>Follow Us</h3>
+    <a href="https://instagram.com/p/DUnzHsuiCx8/?igsh=MWV3a3U5MmswcjZyOA==" style="font-size: 2rem; margin: 0 10px; text-decoration: none;"><img src="image/ins.png" style="border-radius: 50%;width: 35px;height: 35px;"></a>
+    <a href="https://facebook.com/share/p/1DybW5Dbi7/" style="font-size: 2rem; margin: 0 10px; text-decoration: none;"><img src="image/facbook.jpg" style="border-radius: 50%;width: 35px;height: 35px;"></a>
+    <a href="https://youtube.com/shorts/YqpsKQh3wc8?si=UP0BbbKf39UFXo45" style="font-size: 2rem; margin: 0 10px; text-decoration: none;"><img src="image/you.webp" style="border-radius: 50%;width: 50px;height: 50px;"></a>
+    <a href="https://tiktok.com/@zamin.aliabro63.a/video/7633872581086481672?_r=1&u_code=emh3bk496jbg3b&preview_pb=0&sharer_language=en&_d=elg13k7i1i2kk9&share_item_id=7633872581086481672&source=h5_m&timestamp=1779253896&user_id=7554974243927852050&sec_user_id=MS4wLjABAAAABK-4XdUsiHRralLM9RlGy_W0EQJKpAzSshiPU4xs5lgBHnQojvdQVbA8wWMC3Esk&item_author_type=1&social_share_type=0&utm_source=copy&utm_campaign=client_share&utm_medium=android&share_iid=7638969536067307284&share_link_id=cbffe0a8-38d3-4719-bb3b-69259b5668fc&share_app_id=1233&ugbiz_name=MAIN&ug_btm=b2878&sp_root_share_link_id=cbffe0a8-38d3-4719-bb3b-69259b5668fc&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&enable_checksum=1&sp_level=1&sp_root_u=emh3bk496jbg3b&sp_root_d=elg13k7i1i2kk9" style="font-size: 2rem; margin: 0 10px; text-decoration: none;"><img src="image/tik.webp" style="border-radius: 50%;width: 35px;height: 35px;"></a>
+	
+</div>
+
+</footer>
+
+
+<!--section inlin javascript-->
+<script>
+
+/* section offer timing*/
+
+  let time = "12:12:10".split(":").map(Number);
+
+  /* section offer hours */
+  let hours = time[0];
+
+  /*section offer mints*/
+  let minutes = time[1];
+
+  /*section offer seconds*/
+  let seconds = time[2];
+	/*section funtion updater time*/
+  function updateTimer() {
+    seconds--;
+	/*section count seconds*/
+    if (seconds < 0) {
+      seconds = 59;
+      minutes--;
+    }
+	/*section count mintes */
+    if (minutes < 0) {
+      minutes = 59;
+      hours--;
+    }
+	/*section count hours */
+    if (hours < 0) {
+      hours = 0;
+      minutes = 0;
+      seconds = 0;
+	  /*section document*/
+      document.getElementById('timer').textContent = "00:00:00";
+      document.getElementById('timer').style.color = "red";
+      clearInterval(timerInterval);
+      alert("Offer ended!");
+      return;
+    }
+
+    let h = String(hours).padStart(2, '0');
+    let m = String(minutes).padStart(2, '0');
+    let s = String(seconds).padStart(2, '0');
+
+    document.getElementById('timer').textContent = `${h}:${m}:${s}`;
+  }
+
+  let timerInterval = setInterval(updateTimer, 1000);
+
+const toggle = document.getElementById('toggle')
+const nav = document.getElementById('nav')
+
+toggle.addEventListener('click', () => nav.classList.toggle('active'))
+ 
+</script>
+	
+</body>
+</html>
